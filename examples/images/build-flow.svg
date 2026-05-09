@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">present-marp build flow</title>
+  <desc id="desc">Build steps from source markdown to normalized markdown and PDF.</desc>
+  <rect width="960" height="540" fill="#f7f8f5"/>
+  <g font-family="Pretendard, Noto Sans KR, sans-serif">
+    <rect x="90" y="86" width="780" height="72" rx="8" fill="#14212b"/>
+    <text x="132" y="132" fill="#ffffff" font-size="30" font-weight="700">Build Flow</text>
+    <g transform="translate(120 215)">
+      <circle cx="0" cy="0" r="34" fill="#007c89"/>
+      <text x="0" y="10" fill="#ffffff" font-size="28" font-weight="700" text-anchor="middle">1</text>
+      <text x="58" y="-8" fill="#172026" font-size="26" font-weight="700">Read source Markdown</text>
+      <text x="58" y="26" fill="#66717a" font-size="19">front matter와 슬라이드를 읽는다</text>
+    </g>
+    <g transform="translate(120 315)">
+      <circle cx="0" cy="0" r="34" fill="#d8a441"/>
+      <text x="0" y="10" fill="#ffffff" font-size="28" font-weight="700" text-anchor="middle">2</text>
+      <text x="58" y="-8" fill="#172026" font-size="26" font-weight="700">Normalize deck</text>
+      <text x="58" y="26" fill="#66717a" font-size="19">kind, table, image, shape 주석을 변환한다</text>
+    </g>
+    <g transform="translate(120 415)">
+      <circle cx="0" cy="0" r="34" fill="#b64d2a"/>
+      <text x="0" y="10" fill="#ffffff" font-size="28" font-weight="700" text-anchor="middle">3</text>
+      <text x="58" y="-8" fill="#172026" font-size="26" font-weight="700">Render with Marp</text>
+      <text x="58" y="26" fill="#66717a" font-size="19">테마 CSS를 적용해 PDF 또는 HTML을 만든다</text>
+    </g>
+  </g>
+</svg>

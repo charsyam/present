@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">present-marp architecture</title>
+  <desc id="desc">Markdown input flows through normalization and Marp rendering to PDF output.</desc>
+  <rect width="960" height="540" fill="#f7f8f5"/>
+  <g fill="none" stroke="#d9ded8" stroke-width="2">
+    <path d="M90 270h780"/>
+    <path d="M305 270h60"/>
+    <path d="M595 270h60"/>
+  </g>
+  <g font-family="Pretendard, Noto Sans KR, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="75" y="185" width="210" height="170" rx="8" fill="#ffffff" stroke="#007c89" stroke-width="5"/>
+      <text x="180" y="252" fill="#172026" font-size="28" font-weight="700">Markdown</text>
+      <text x="180" y="292" fill="#66717a" font-size="19">의미 중심 원본</text>
+    </g>
+    <g>
+      <rect x="375" y="185" width="210" height="170" rx="8" fill="#ffffff" stroke="#d8a441" stroke-width="5"/>
+      <text x="480" y="252" fill="#172026" font-size="28" font-weight="700">Normalizer</text>
+      <text x="480" y="292" fill="#66717a" font-size="19">레이아웃 클래스 부여</text>
+    </g>
+    <g>
+      <rect x="675" y="185" width="210" height="170" rx="8" fill="#ffffff" stroke="#b64d2a" stroke-width="5"/>
+      <text x="780" y="252" fill="#172026" font-size="28" font-weight="700">Marp PDF</text>
+      <text x="780" y="292" fill="#66717a" font-size="19">표준 발표 자료</text>
+    </g>
+  </g>
+  <g fill="#14212b">
+    <path d="M330 270l-18-11v22z"/>
+    <path d="M630 270l-18-11v22z"/>
+  </g>
+</svg>
